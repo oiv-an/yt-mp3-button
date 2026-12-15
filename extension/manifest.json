@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "YT MP3 (IVOL)",
+  "version": "1.2.0",
+  "description": "One button under YouTube video: download best-quality MP3 to ~/Downloads/YoutubeToMp3 via yt-dlp.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlLD8rGouVeAnyQ6rVuyR25DBlpPodiMgE5YkYbjC72bMtEz6U1THyRo0BVEAzNjjuegPagYHDfXn3cbd8CIQ7bV9LDcpGN2nCaKamRFrKBTXHtArFEvrEy9o2AQXrAV2jDlyHE2b1Ilp1oVb+OSe1IVEYqxxWRMt5YdWmzImTKHSkr97eZaE5f6Psliyt8wZ9i2AMeXHxvbyejR/hJiVJ9hwnTRkrvuhkz+uonDHKnEboVzS8EORiL8vhrcjeA7k926IjCk4eV2Bb6vsrApWp+iZCEnW8fKb2s0it5OxlqiHinGwpSg4FMV+qqqXjwQ1nMpQOy9lk5ikeZD3jGSwKwIDAQAB",
+  "permissions": ["nativeMessaging"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*", "https://music.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

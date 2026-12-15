@@ -1,0 +1,9 @@
+# Local agent/editor files
+CURRENT_TASK.md
+.ivol/
+.vscode/
+.DS_Store
+# Generated per machine by install.sh
+host/run.sh
+host/host.log
+__pycache__/

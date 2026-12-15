@@ -1,0 +1,65 @@
+.ivol-ytmp3 {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  height: 36px;
+  width: 92px;
+  justify-content: center;
+  margin-left: 8px;
+  padding: 0 10px;
+  border: none;
+  border-radius: 18px;
+  background: #cc0000;
+  color: #fff;
+  font:
+    500 14px/36px Roboto,
+    Arial,
+    sans-serif;
+  white-space: nowrap;
+  cursor: pointer;
+  vertical-align: middle;
+}
+.ivol-ytmp3:hover {
+  background: #e00000;
+}
+.ivol-ytmp3 .ivol-label {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  text-align: center;
+}
+.ivol-ytmp3 .ivol-bar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  background: #1e88e5;
+  transition: width 0.3s ease;
+}
+.ivol-ytmp3.busy {
+  background: #3a3a3a;
+  cursor: progress;
+}
+.ivol-ytmp3.pulse .ivol-bar {
+  animation: ivol-pulse 1s ease-in-out infinite alternate;
+}
+@keyframes ivol-pulse {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.55;
+  }
+}
+.ivol-ytmp3.done {
+  background: #2e7d32;
+}
+.ivol-ytmp3.done .ivol-bar {
+  width: 0 !important;
+}
+.ivol-ytmp3.err {
+  background: #8e24aa;
+}
